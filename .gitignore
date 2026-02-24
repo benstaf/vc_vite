@@ -1,0 +1,13 @@
+vc_vite_env/
+venv/
+env/
+.env
+__pycache__/
+*.pyc
+*.pyo
+uploads/
+frontend/node_modules/
+frontend/.vite/
+.DS_Store
+.vscode/
+.idea/
